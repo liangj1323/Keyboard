@@ -2,7 +2,7 @@ My journal entries that I put in after the deadline was due. Please add these on
 My journal entries on Half Life might be a bit undescriptive --> If you return these and mention the journals, I can add more details!
 
 
-DATE: 20/12/26          TIME:
+DATE: 20/12/26          TIME: 0.4h
 
 
 I altered the wires on the glasses a bit to quickly add some text onto this. I altered them so they are on the outside of it and won't get in the way of the text.
@@ -20,4 +20,7 @@ I decided that this isn't a large problem and I just excluded violations
 
 I then did my gerber and dril files and zipped them into the github repo
 
-Finished the BOM
+
+DATE: 23/12/26       TIME:
+
+The project got returned but I still can't change the journal so the journal are still going here.
