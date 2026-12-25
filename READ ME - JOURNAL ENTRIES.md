@@ -14,13 +14,48 @@ After altering it gave a few issues here. I quickly fixed them - no big deal:
 Unfortunately I don't have much more time to finish the text, but this will have to do for now....
 
 Some of these don't works: I will just shrink my text smaller
-<img width="898" height="144" alt="image" src="https://github.com/user-attachments/assets/d62b64e2-a5e3-46ba-931c-f686cfe882d1" />
 
 I decided that this isn't a large problem and I just excluded violations
 
 I then did my gerber and dril files and zipped them into the github repo
 
 
-DATE: 23/12/26       TIME:
+DATE: 23/12/26       TIME: 0.3h
 
-The project got returned but I still can't change the journal so the journal are still going here.
+Right now, I just want to focus on finishing my repo, etc. I'm confused with which ones I exported, so I will export all the files.
+
+I don't know where I went but I found a text file on what should be in my repo, and the BOM, so I will follow that.
+
+In my other project, I put my BOM as a .txt file and that was partly why it was rejected - apparently
+
+https://hwdocs.hackclub.dev/shipping/101/#4-write-a-readmemd-about-your-project
+
+I will also have to rewrite all the my readme to include more details.
+
+As I was deleting some of my files, this really weird things happened, I couldn't delete them.
+<img width="2084" height="387" alt="image" src="https://github.com/user-attachments/assets/26806bd6-9d25-456d-864c-bbfb0374fee1" />
+
+I then realised that I just had to press commit changes to finalise the deletions of the files.
+
+Following the guidelines, I should also put some images for the schematic and pcb.
+
+
+These are all the files:
+<img width="1377" height="611" alt="image" src="https://github.com/user-attachments/assets/9cdb32be-7361-45e2-a84d-22714a0a2331" />
+
+
+Now I will now order them into the respective files that they should be in.
+
+I can't actually figure out how to add a folder to the repo.
+
+I ended up making a file with the / command to create a folder. Than I reimported the PCB files into the folder and deleted the old ones in the main branch.
+
+Ordered version: <img width="1390" height="458" alt="image" src="https://github.com/user-attachments/assets/6b7a26f7-a818-46ae-8811-5486f430d2de" />
+
+Ok that's the first step done!
+
+DATE: 25/12/26           TIME:
+
+Merry Christmas!
+Anyways, now I have to make the BOM. On the Hack Club documentation guide there was a template on google sheets!
+I also need to save pictures of my carts along the way to submit when I hand in my project]
