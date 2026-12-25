@@ -10,6 +10,8 @@ One of the hardest things that I never expected was finishing my BOM for this. T
 
 I am also a beginner at this, so when reviewing, please take in the fact that some part will have taken me a lot longer than normal.
 
+No offense, but I have a lot of things to do outside of this, so I'm (unfortunately) not planning on building this. Nonetheless, I have spent loads of time and effort in this project, so if you want to return it or reject it, please send me a dm on slack so I can fix it, or just at least give me some credit!
+
 So, that was also a really hard part, but I'm actually really proud of myself for eventually finishing this challenge and handing it in. Thanks!
 
 <img width="1507" height="875" alt="image" src="https://github.com/user-attachments/assets/2b333e87-22f7-4787-8c04-6acef028090a" />
